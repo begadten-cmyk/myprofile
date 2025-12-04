@@ -1,6 +1,6 @@
 # Hi, I'm Begad Alymany
 
-Honors Computer Science student @ UT Knoxville. Building simple, reliable software with Python & TypeScript. Open to Summer 2026 SWE internships (NYC/SF/remote).
+Honors Computer Science student @ The University of Tennessee. Building simple, reliable software with Python & TypeScript. Open to Summer 2026 SWE internships.
 
 - **School:** B.S. Computer Science, Chancellor’s Honors — University of Tennessee, Knoxville  
 - **Interests:** Backend APIs, full-stack web, data/ML reliability, security-minded engineering  
@@ -24,7 +24,7 @@ Honors Computer Science student @ UT Knoxville. Building simple, reliable softwa
 **Tools:** Git/GitHub, Unix, basic testing/CI
 
 ## Links
-- **Email:** balymany@vols.utk.edu  
+- **Email:** begadten@gmail.com
 - **LinkedIn:** https://linkedin.com/in/begad-alymany  
 - **GitHub:** https://github.com/begadten-cmyk  
 - **Resume (PDF):** /mnt/data/Resume - Begad Alymany - December 2025.pdf
